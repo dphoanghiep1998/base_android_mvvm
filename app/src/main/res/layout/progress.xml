@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/progressView"
+    android:layout_width="match_parent"
+    android:background="#4B000000"
+    android:translationZ="100dp"
+    android:clickable="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_height="match_parent">
+
+    <ProgressBar
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminateTint="@color/white"
+        android:layout_centerInParent="true" />
+
+    <TextView
+        android:id="@+id/title_loading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:text="@string/loading_please_wait"
+        style="@style/text_14_500"/>
+</LinearLayout>

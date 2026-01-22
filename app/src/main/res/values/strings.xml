@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">camera_gps_map</string>
+    <string name="internet_not_available">Internet is not available, please try again!</string>
+    <string name="loading_please_wait">Loading, please wait!</string>
+</resources>
